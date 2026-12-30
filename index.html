@@ -13,7 +13,9 @@
   1. Replace every text in [SQUARE BRACKETS].
   2. YouTube: replace VIDEO_ID_... with the ID only.
      youtube.com/watch?v=abc123 -> https://www.youtube.com/embed/abc123
-  3. GitHub: replace USERNAME/REPO in both project buttons.
+  3. Screenshots: put lab1.png ... lab5.png, project1.png, project2.png
+     in the "image" folder next to this file.
+  4. GitHub: add your repo link to href="" on the Project 1 button.
 -->
     <style>
       :root {
@@ -223,6 +225,13 @@
         border-radius: 6px;
         background: #000;
       }
+      .shot {
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        object-fit: contain;
+        border-radius: 6px;
+      }
       .btn {
         align-self: flex-start;
         margin-top: auto;
@@ -343,13 +352,19 @@
               <h3>Lab 1: UI</h3>
               <p>Building the app’s user interface and layout.</p>
               <iframe
-                src="https://youtu.be/pkvlC9lH4p0?si=1PiCdoTsbwma1YJF"
+                src="https://youtu.be/pkvlC9lH4p0?si=UpFeSXLpZtnURbM1"
                 title="Lab 1 UI demo video"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+              <img
+                class="shot"
+                src="image/lab1.png"
+                alt="Lab 1 screenshot"
+                loading="lazy"
+              />
               <h4>Reflection</h4>
               <p>
                 In this lab, I learned the fundamentals of designing a user
@@ -360,13 +375,19 @@
               <h3>Lab 2: Interaction</h3>
               <p>Handling user input and making the app respond to it.</p>
               <iframe
-                src="https://youtu.be/fg36NlwfZgY?si=BcKDWB6A0s_53f_2"
+                src="https://youtu.be/fg36NlwfZgY?si=qFmplJKyI1pvJqx-"
                 title="Lab 2 Interaction demo video"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+              <img
+                class="shot"
+                src="image/lab2.png"
+                alt="Lab 2 screenshot"
+                loading="lazy"
+              />
               <h4>Reflection</h4>
               <p>
                 This lab helped me understand how to create responsive and
@@ -378,13 +399,19 @@
               <h3>Lab 3: Material Design</h3>
               <p>Applying Material Design components, colour and typography.</p>
               <iframe
-                src="https://youtu.be/tNg_mwoF5Pk?si=GziZy0NNE3ZXPKyT"
+                src="https://youtu.be/tNg_mwoF5Pk?si=0mOJy8cWFNRF56S6"
                 title="Lab 3 Material Design demo video"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+              <img
+                class="shot"
+                src="image/lab3.png"
+                alt="Lab 3 screenshot"
+                loading="lazy"
+              />
               <h4>Reflection</h4>
               <p>
                 This lab taught me the importance of using Material Design
@@ -396,13 +423,19 @@
               <h3>Lab 4: Navigation</h3>
               <p>Moving between screens with a clear navigation flow.</p>
               <iframe
-                src="https://youtu.be/xAkntE5hCGc?si=HkYFPw7YW2W5FUtY"
+                src="https://youtu.be/xAkntE5hCGc?si=ViExDz__qKaJZAtg"
                 title="Lab 4 Navigation demo video"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+              <img
+                class="shot"
+                src="image/lab4.png"
+                alt="Lab 4 screenshot"
+                loading="lazy"
+              />
               <h4>Reflection</h4>
               <p>
                 This lab provided valuable insights into creating a seamless
@@ -414,13 +447,19 @@
               <h3>Lab 5: Room</h3>
               <p>Saving data on the device with the Room database.</p>
               <iframe
-                src="https://youtu.be/-p_Rv5MWiD4?si=uSZRsMJSPQyJpfzw"
+                src="https://youtu.be/-p_Rv5MWiD4?si=uQzsftbrcr1QW5bz"
                 title="Lab 5 Room demo video"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
-              ></iframe>
+              ></iframe
+              ><img
+                class="shot"
+                src="image/lab5.png"
+                alt="Lab 5 screenshot"
+                loading="lazy"
+              />
               <h4>Reflection</h4>
               <p>
                 This lab introduced me to the Room database, a powerful tool for
@@ -441,41 +480,76 @@
           <div class="grid">
             <article>
               <h3>Project 1: [APP NAME]</h3>
-              <p>[PROBLEM STATEMENT: 1–2 SENTENCES]</p>
+              <p>
+                Students often having a hard time to track their money and where
+                did they spent it and if they feel like they need some extra
+                income, they often having a hard time to find a part time work
+                or the work doesn't fit in their schedule. This app help them
+                manage the problems
+              </p>
               <p>Built on Lab 4 with working features.</p>
               <iframe
-                src="https://youtu.be/UNn03X_swuw?si=grjoWjIJxac6kQxq"
+                src="https://youtu.be/UNn03X_swuw?si=wi0TJF8evreR15mr"
                 title="Project 1 video presentation"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+
+              <img
+                class="shot"
+                src="image/project1.png"
+                alt="Project 1 screenshot"
+                loading="lazy"
+              />
               <h4>Lessons learned</h4>
               <p>
                 In this project, i implemented all the knowledge gained from the
                 previous labs 1 until 4. this help me established the
                 application in early stages.
               </p>
+              <a
+                class="btn"
+                href="https://github.com/a211176-maker/A211176_AdamAiman_DrNorizal_Project1"
+                >View on GitHub</a
+              >
             </article>
             <article>
               <h3>Project 2: [APP NAME]</h3>
-              <p>[PROBLEM STATEMENT: 1–2 SENTENCES]</p>
+              <p>
+                Students often having a hard time to track their money and where
+                did they spent it and if they feel like they need some extra
+                income, they often having a hard time to find a part time work
+                or the work doesn't fit in their schedule. This app help them
+                manage the problems
+              </p>
               <p>Extends Lab 5 with an API, sensors and cloud services.</p>
               <iframe
-                src="https://youtu.be/NpK7naBHFuM?si=OXKOJi2cxl7z3m2j"
+                src="https://youtu.be/NpK7naBHFuM?si=fCzf5WuQnrMfnh2r"
                 title="Project 2 video presentation"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="encrypted-media; picture-in-picture"
                 allowfullscreen
               ></iframe>
+              <img
+                class="shot"
+                src="image/project2.png"
+                alt="Project 2 screenshot"
+                loading="lazy"
+              />
               <h4>Lessons learned</h4>
               <p>
                 Project 2 is where I integrated the API, sensors, and firebase
                 in the application. I struggled with the integration process but
                 ultimately succeeded in creating a functional application.
               </p>
+              <a
+                class="btn"
+                href="https://github.com/a211176-maker/A211176_AdamAiman_DrNorizal_Project2/tree/main"
+                >View on GitHub</a
+              >
             </article>
           </div>
         </div>
@@ -485,12 +559,17 @@
         <div class="wrap">
           <h2>Reflection and learning journey</h2>
           <p class="prose">
-            Throughout this course, I have developed a strong foundation in
-            mobile app development, particularly in designing intuitive user
-            interfaces and implementing core functionalities. The hands-on
-            projects have allowed me to apply theoretical knowledge in
-            real-world scenarios, enhancing my problem-solving skills and
-            technical expertise.
+            This course gave me a much stronger foundation in mobile app
+            development, especially in designing clear user interfaces and
+            building core features. The five labs took me through it step by
+            step, starting with basic layouts, then user input, Material Design,
+            navigation, and finally saving data with Room. The two projects were
+            where everything came together. I had to apply what I'd learned to
+            real problems, like helping students manage their budget. Project 2
+            was the toughest because connecting the API, sensors and Firebase
+            didn't go smoothly at first. Working through those issues made me a
+            better problem solver and more confident in my technical skills. I
+            still have plenty to learn, but I now feel ready to build more.
           </p>
         </div>
       </section>
